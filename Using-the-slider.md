@@ -1,4 +1,3 @@
-# Using the slider
 Hi there, 
 this is a very simple slider for Magento. 
 Every slide is kept into a single cms block. 
